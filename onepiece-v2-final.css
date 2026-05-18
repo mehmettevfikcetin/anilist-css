@@ -1,0 +1,451 @@
+/*
+═══════════════════════════════════════════════════════
+  ONE PIECE ─ The Grand Line
+  AniList Profile Theme  ·  v2.0
+  Araştırılmış ve test edilmiş selektörler kullanıldı
+═══════════════════════════════════════════════════════
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300;400&display=swap');
+
+/* ═══ RENKLER ═══ */
+:root, .site-theme-dark, .site-theme-contrast {
+    --op-navy:     13, 25, 42;
+    --op-ocean:    18, 52, 86;
+    --op-gold:     212, 168, 67;
+    --op-red:      180, 35, 35;
+    --op-cream:    232, 220, 190;
+    --op-teal:     22, 95, 120;
+
+    --genre-color-one: #d4a843;
+    --genre-color-two: #c0392b;
+    --genre-color-thr: #1a6b8a;
+    --genre-color-fou: #8b6914;
+    --genre-color-fiv: #2c7a7b;
+    --genre-color-six: #e8dcc8;
+
+    --color-background:           13, 25, 42;
+    --color-foreground:           18, 34, 58;
+    --color-foreground-grey:      15, 28, 48;
+    --color-foreground-grey-dark: 10, 20, 36;
+    --color-foreground-blue:      15, 28, 48;
+    --color-foreground-blue-dark: 10, 20, 36;
+    --color-text:                 210, 198, 172;
+    --color-text-light:           212, 168, 67;
+    --color-text-lighter:         180, 160, 100;
+    --color-text-lightest:        232, 220, 190;
+    --color-background-100:       18, 34, 58;
+    --color-background-200:       13, 25, 42;
+    --color-background-300:       22, 40, 68;
+    --color-gray-100:             210, 198, 172;
+    --color-gray-600:             212, 168, 67;
+    --color-gray-700:             212, 168, 67;
+    --color-gray-800:             232, 220, 190;
+    --color-gray-900:             232, 220, 190;
+    --color-green:                var(--op-gold);
+    --color-blue:                 var(--op-teal);
+}
+
+body {
+    font-family: 'Jost', sans-serif !important;
+    font-weight: 300 !important;
+    color: rgb(var(--color-text)) !important;
+}
+
+/* ═══ BANNER SHADOW — Automail'in eklediği gölgeyi kapat ═══ */
+.banner .shadow {
+    display: none !important;
+}
+
+/* ═══ NAV BAR ═══ */
+#nav {
+    background: rgba(10, 18, 32, 0.92) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-bottom: 1px solid rgba(212, 168, 67, 0.25) !important;
+    top: 0 !important;
+}
+
+.logo img {
+    content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='10' r='5' fill='none' stroke='%23d4a843' stroke-width='2.5'/><line x1='32' y1='15' x2='32' y2='54' stroke='%23d4a843' stroke-width='2.5' stroke-linecap='round'/><path d='M 18 32 Q 10 36 10 44 Q 10 54 20 56 L 32 54 L 44 56 Q 54 54 54 44 Q 54 36 46 32' fill='none' stroke='%23d4a843' stroke-width='2.5' stroke-linecap='round'/><line x1='20' y1='28' x2='44' y2='28' stroke='%23d4a843' stroke-width='2.5' stroke-linecap='round'/><circle cx='32' cy='10' r='2.5' fill='%23d4a843'/></svg>") !important;
+    width: 46px !important;
+    height: 46px !important;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    filter: drop-shadow(0 0 6px rgba(212, 168, 67, 0.4)) !important;
+}
+.logo img:hover {
+    transform: rotate(-20deg) scale(1.1) !important;
+}
+
+#nav .link, .nav .link a {
+    font-family: 'Cinzel', serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.1em !important;
+    font-size: 1.05rem !important;
+    color: rgba(210, 198, 172, 0.65) !important;
+    transition: color 0.4s ease !important;
+}
+#nav .link:hover, .nav .link:hover a {
+    color: rgb(var(--op-gold)) !important;
+}
+
+.quick-search {
+    background: rgba(13, 25, 42, 0.85) !important;
+    border: 1px solid rgba(212, 168, 67, 0.2) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+/* ═══ BANNER ═══ */
+.banner {
+    filter: saturate(0.9) brightness(0.88) contrast(0.98) !important;
+}
+
+.banner .name,
+.banner-content h1.name {
+    font-family: 'Cinzel Decorative', serif !important;
+    font-weight: 700 !important;
+    font-size: 3.8rem !important;
+    color: rgb(var(--op-gold)) !important;
+    letter-spacing: 0.06em !important;
+}
+.banner-content h1.name {
+    filter:
+        drop-shadow(0 3px 12px rgba(0, 0, 0, 0.8))
+        drop-shadow(0 0 28px rgba(212, 168, 67, 0.35)) !important;
+}
+
+.banner .banner-content::after {
+    content: "⚓  The Grand Line  ⚓" !important;
+    background: rgba(10, 18, 32, 0.75) !important;
+    backdrop-filter: blur(8px) !important;
+    border: 1px solid rgba(212, 168, 67, 0.35) !important;
+    border-radius: 2px !important;
+    color: rgb(var(--op-gold)) !important;
+    padding: 6px 18px !important;
+    margin-bottom: 20px !important;
+    margin-right: 16px !important;
+    font-family: 'Cinzel', serif !important;
+    font-weight: 400 !important;
+    font-size: 1.05rem !important;
+    letter-spacing: 0.25em !important;
+    cursor: default !important;
+    order: 2 !important;
+}
+
+.banner .follower-badge { order: 3 !important; }
+.banner .actions        { order: 4 !important; }
+.banner .avatar         { order: 0 !important; }
+
+.header-wrap .avatar {
+    border-radius: 4px !important;
+    border: 2px solid rgba(212, 168, 67, 0.5) !important;
+    box-shadow:
+        0 4px 20px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(212, 168, 67, 0.15),
+        0 0 30px rgba(212, 168, 67, 0.1) !important;
+    transition: box-shadow 0.5s ease !important;
+}
+.header-wrap .avatar:hover {
+    box-shadow:
+        0 6px 28px rgba(0, 0, 0, 0.6),
+        0 0 0 2px rgba(212, 168, 67, 0.4),
+        0 0 45px rgba(212, 168, 67, 0.2) !important;
+}
+
+.nav-wrap {
+    border-top: 1px solid rgba(212, 168, 67, 0.2) !important;
+    border-bottom: 1px solid rgba(212, 168, 67, 0.2) !important;
+    background: rgba(10, 18, 32, 0.7) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+.header-wrap .nav-wrap .nav .link {
+    font-family: 'Cinzel', serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.1em !important;
+    font-size: 1.05rem !important;
+    color: rgba(210, 198, 172, 0.6) !important;
+    transition: color 0.4s ease, border-color 0.4s ease !important;
+    border-bottom: 2px solid transparent !important;
+}
+.header-wrap .nav-wrap .nav .link:hover {
+    color: rgb(var(--op-gold)) !important;
+    border-bottom-color: rgba(212, 168, 67, 0.5) !important;
+}
+.header-wrap .nav-wrap .nav .link.router-link-active {
+    color: rgb(var(--op-gold)) !important;
+    border-bottom-color: rgb(var(--op-gold)) !important;
+}
+
+/* ═══ ARKA PLAN ═══ */
+#app {
+    background:
+        radial-gradient(ellipse 80% 40% at 50% 100%, rgba(22, 95, 120, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 0% 50%, rgba(212, 168, 67, 0.04) 0%, transparent 50%),
+        radial-gradient(ellipse 50% 40% at 100% 30%, rgba(180, 35, 35, 0.04) 0%, transparent 50%),
+        rgb(var(--color-background)) !important;
+}
+
+#app > .content.container > .user {
+    background: none !important;
+}
+
+/* ═══ KART BORDERLARI ═══ */
+.list-stats,
+.about > .content-wrap,
+.activity-entry > .wrap,
+.genre-overview,
+.activity-history,
+.load-more,
+.el-textarea,
+.markdown-editor,
+.favourites-wrap,
+.reply {
+    border: 1px solid rgba(212, 168, 67, 0.18) !important;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease !important;
+    border-radius: 4px !important;
+}
+
+.list-stats:hover,
+.activity-entry > .wrap:hover {
+    border-color: rgba(212, 168, 67, 0.38) !important;
+    box-shadow: 0 4px 24px rgba(212, 168, 67, 0.07) !important;
+}
+
+.user .overview {
+    grid-template-columns: calc(45% - 40px) 55% !important;
+}
+
+/* ═══ BIO — Yıldızlı Gece Okyanusu ═══ */
+#app .about .content-wrap {
+    background:
+        radial-gradient(circle 1.5px at 8%  12%, rgba(255,255,255,0.85) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 18%  5%,  rgba(255,255,255,0.65) 0%, transparent 100%),
+        radial-gradient(circle 2px  at 28%  18%, rgba(255,255,255,0.75) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 38%  8%,  rgba(255,255,255,0.55) 0%, transparent 100%),
+        radial-gradient(circle 1.5px at 50% 3%,  rgba(255,255,255,0.70) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 62%  14%, rgba(255,255,255,0.60) 0%, transparent 100%),
+        radial-gradient(circle 2px  at 72%  7%,  rgba(255,255,255,0.65) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 82%  18%, rgba(255,255,255,0.50) 0%, transparent 100%),
+        radial-gradient(circle 1.5px at 90% 10%, rgba(255,255,255,0.55) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 95%  22%, rgba(255,255,255,0.45) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 12%  30%, rgba(255,255,255,0.35) 0%, transparent 100%),
+        radial-gradient(circle 1.5px at 45% 28%, rgba(255,255,255,0.40) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 78%  32%, rgba(255,255,255,0.30) 0%, transparent 100%),
+        radial-gradient(circle 2px  at 25%  45%, rgba(255,255,220,0.25) 0%, transparent 100%),
+        radial-gradient(circle 1px  at 65%  42%, rgba(255,255,220,0.20) 0%, transparent 100%),
+        radial-gradient(ellipse 90% 25% at 50% 100%, rgba(22, 95, 120, 0.45) 0%, transparent 100%),
+        radial-gradient(ellipse 60% 15% at 50% 100%, rgba(212, 168, 67, 0.08) 0%, transparent 100%),
+        linear-gradient(180deg,
+            rgba(5,  10, 28, 0.97) 0%,
+            rgba(8,  16, 40, 0.96) 40%,
+            rgba(10, 24, 55, 0.95) 75%,
+            rgba(8,  20, 48, 0.97) 100%
+        ) !important;
+    border: 1px solid rgba(212, 168, 67, 0.3) !important;
+    border-radius: 6px !important;
+    backdrop-filter: blur(6px) !important;
+    -webkit-backdrop-filter: blur(6px) !important;
+    max-height: none !important;
+    box-shadow:
+        0 0 0 1px rgba(212, 168, 67, 0.1),
+        inset 0 1px 0 rgba(212, 168, 67, 0.15),
+        0 4px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+.about .markdown {
+    font-family: 'Crimson Pro', serif !important;
+    font-size: 1.12em !important;
+    line-height: 1.95 !important;
+    color: rgba(232, 220, 190, 0.88) !important;
+}
+
+.about .markdown h1,
+.about .markdown h2,
+.about .markdown h3 {
+    font-family: 'Cinzel', serif !important;
+    font-weight: 500 !important;
+    color: rgb(var(--op-gold)) !important;
+    letter-spacing: 0.05em !important;
+}
+
+.about .markdown blockquote {
+    border-left: 2px solid rgba(212, 168, 67, 0.5) !important;
+    padding-left: 16px !important;
+    font-style: italic !important;
+    color: rgba(212, 168, 67, 0.75) !important;
+}
+
+/* ═══ GENRE ═══ */
+.genres .genre:nth-child(1) .name   { background: var(--genre-color-one) !important; color: rgba(10,18,32,0.85) !important; }
+.genres .genre:nth-child(1) .amount { color: var(--genre-color-one) !important; }
+.percentage-bar .percentage:nth-child(1) { background: var(--genre-color-one) !important; }
+.genres .genre:nth-child(2) .name   { background: var(--genre-color-two) !important; color: rgba(232,220,190,0.9) !important; }
+.genres .genre:nth-child(2) .amount { color: var(--genre-color-two) !important; }
+.percentage-bar .percentage:nth-child(2) { background: var(--genre-color-two) !important; }
+.genres .genre:nth-child(3) .name   { background: var(--genre-color-thr) !important; color: rgba(232,220,190,0.9) !important; }
+.genres .genre:nth-child(3) .amount { color: var(--genre-color-thr) !important; }
+.percentage-bar .percentage:nth-child(3) { background: var(--genre-color-thr) !important; }
+.genres .genre:nth-child(4) .name   { background: var(--genre-color-fou) !important; color: rgba(232,220,190,0.9) !important; }
+.genres .genre:nth-child(4) .amount { color: var(--genre-color-fou) !important; }
+.percentage-bar .percentage:nth-child(4) { background: var(--genre-color-fou) !important; }
+.genres .genre:nth-child(5) .name   { background: var(--genre-color-fiv) !important; color: rgba(232,220,190,0.9) !important; }
+.genres .genre:nth-child(5) .amount { color: var(--genre-color-fiv) !important; }
+.percentage-bar .percentage:nth-child(5) { background: var(--genre-color-fiv) !important; }
+.percentage-bar .percentage:nth-child(6) { background: var(--genre-color-six) !important; }
+.genres .genre .name {
+    font-family: 'Cinzel', serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.05em !important;
+    border-radius: 3px !important;
+}
+
+/* ═══ FAVORİLER ═══ */
+.overview .favourites > .favourites-wrap {
+    background: rgba(15, 28, 48, 0.55) !important;
+    backdrop-filter: blur(6px) !important;
+    display: grid !important;
+    grid-gap: 20px !important;
+    grid-template-columns: repeat(auto-fill, 85px) !important;
+    margin-bottom: 30px !important;
+    padding: 22px !important;
+    grid-template-rows: unset !important;
+    width: unset !important;
+    border-radius: 6px !important;
+}
+.overview .favourites > .favourites-wrap > div,
+.overview .favourites > .favourites-wrap > a {
+    margin-bottom: 18px !important;
+    margin-right: 18px !important;
+    column-gap: unset !important;
+    transition: transform 0.4s ease !important;
+}
+.overview .favourites > .favourites-wrap > a:hover { transform: translateY(-4px) !important; }
+.favourites.preview .favourites-wrap {
+    display: block !important;
+    margin-bottom: 25px !important;
+    padding: 20px !important;
+}
+
+/* ═══ İSTATİSTİKLER ═══ */
+.statistics .stat .value,
+.user-stats .stat .value,
+.section .stats-wrap .stat .value {
+    color: rgb(var(--op-gold)) !important;
+    font-family: 'Cinzel', serif !important;
+    font-weight: 600 !important;
+}
+.statistics .stat .label,
+.user-stats .stat .label,
+.section .stats-wrap .stat .label {
+    color: rgba(210, 198, 172, 0.55) !important;
+    font-family: 'Jost', sans-serif !important;
+    font-weight: 200 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    font-size: 0.9rem !important;
+}
+.user-page-unscoped .progress .bar,
+.list-stats .progress .bar {
+    background: linear-gradient(270deg, rgb(var(--op-red)), rgb(var(--op-gold))) !important;
+    opacity: 0.8 !important;
+}
+
+/* ═══ AKTİVİTE ═══ */
+.activity-feed .activity-entry > .wrap:hover { background: rgba(212, 168, 67, 0.04) !important; }
+.wrap > .time {
+    color: rgba(212, 168, 67, 0.5) !important;
+    font-family: 'Jost', sans-serif !important;
+    font-weight: 200 !important;
+    letter-spacing: 0.04em !important;
+}
+.activity-feed .liked { color: rgb(var(--op-gold)) !important; }
+.activity-history .day {
+    filter: hue-rotate(180deg) saturate(0.5) brightness(0.8) !important;
+    opacity: 0.8 !important;
+}
+
+/* ═══ MEDYA KAPAKLARI ═══ */
+.cover-wrap, .favourite .cover, .media-preview-card .cover, .media-card .cover {
+    filter: saturate(0.8) brightness(0.88) !important;
+    transition: filter 0.4s ease, transform 0.4s ease !important;
+    border-radius: 4px !important;
+}
+.cover-wrap:hover, .favourite:hover .cover, .media-card:hover .cover {
+    filter: saturate(1.0) brightness(1.0) !important;
+    transform: translateY(-3px) !important;
+}
+
+/* ═══ LİNKLER ═══ */
+a { transition: color 0.4s ease !important; }
+a:hover { color: rgb(var(--op-gold)) !important; }
+
+/* ═══ SCROLLBAR ═══ */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(212, 168, 67, 0.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(212, 168, 67, 0.6); }
+body::-webkit-scrollbar-track { background: transparent; }
+
+/* ═══ FOOTER ═══ */
+#app .wrap .footer {
+    background: rgba(10, 18, 32, 0.7) !important;
+    color: rgba(210, 198, 172, 0.5) !important;
+    border-top: 1px solid rgba(212, 168, 67, 0.2) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+/* ═══ BAŞLIKLAR ═══ */
+h1, h2, h3, .section-title, .header h2 {
+    font-family: 'Cinzel', serif !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.05em !important;
+    color: rgb(var(--op-cream)) !important;
+}
+.section > .header, .section h2 {
+    font-family: 'Cinzel', serif !important;
+    font-size: 1.3rem !important;
+    letter-spacing: 0.08em !important;
+    color: rgb(var(--op-gold)) !important;
+}
+
+/* ═══ BUTONLAR ═══ */
+.button, button.button {
+    background: rgba(13, 25, 42, 0.7) !important;
+    border: 1px solid rgba(212, 168, 67, 0.3) !important;
+    color: rgb(var(--op-gold)) !important;
+    font-family: 'Cinzel', serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.08em !important;
+    font-size: 0.8rem !important;
+    border-radius: 3px !important;
+    transition: all 0.4s ease !important;
+}
+.button:hover, button.button:hover {
+    background: rgba(212, 168, 67, 0.12) !important;
+    border-color: rgb(var(--op-gold)) !important;
+    color: rgb(var(--op-cream)) !important;
+    box-shadow: 0 0 12px rgba(212, 168, 67, 0.2) !important;
+}
+
+/* ═══ FORM ═══ */
+.el-textarea__inner, .el-input__inner, .markdown-editor textarea {
+    background: rgba(10, 18, 32, 0.6) !important;
+    border: 1px solid rgba(212, 168, 67, 0.2) !important;
+    color: rgb(var(--color-text)) !important;
+    font-family: 'Jost', sans-serif !important;
+    font-weight: 300 !important;
+    transition: border-color 0.4s ease !important;
+}
+.el-textarea__inner:focus, .el-input__inner:focus {
+    border-color: rgba(212, 168, 67, 0.5) !important;
+}
+
+/* ═══ SON DOKUNUŞLAR ═══ */
+.notifications.unread { background: rgb(var(--op-red)) !important; }
+::selection { background: rgba(212, 168, 67, 0.25); color: rgb(var(--op-cream)); }
+.hohColourPicker, .hohDismiss, .hohDownload { display: none !important; }
+
+/*
+  "I'm going to be King of the Pirates!" ─ Monkey D. Luffy
+*/
